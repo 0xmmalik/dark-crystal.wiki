@@ -1,4 +1,4 @@
-These are specially-crafted bones whose sole purposes are for crafting. They are used to craft Magic Bones and tools.
+These are specially-crafted bones whose sole purposes are for crafting. They are used to craft [Magic Bones](Magic-Bone) and tools.
 
 Their crafting recipe is:
 
