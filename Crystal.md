@@ -9,4 +9,4 @@ OOO
 O = obsidian; B = blaze powder; N = nether star
 ```
 
-They are usually crafted with [Dark Rods](../Dark-Rod) to make tools.
+They are usually crafted with [Dark Rods](Dark-Rod) to make tools.
