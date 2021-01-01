@@ -26,7 +26,7 @@ To use the Ultra Crystal, right-click it when it is in your hand. It will perman
 - conduit power
 - dolphin's grace
 
-It will apply a random amplifier (from 1-5) to that effect. Additionally, there is a 6.25% chance of instant death (the instant damage potion effect) when using the Ultra Crystal, so use it at your own risk.
+It will apply a random amplifier (from 1-5) to that effect (so you could technically become invincible with Resistance V, though there is only a 1.25% chance of that happening). Additionally, there is a 6.25% chance of instant death (the instant damage potion effect) when using the Ultra Crystal, so use it at your own risk.
 
 # Obtainability
 The Ultra Crystal is designed to be extremely rare as you have to kill a total of nine Withers to obtain it (five Crystals with one nether star each and four additional nether stars). This is why it may be helpful to have established a Wither farm or something in the End to help you with this task.
